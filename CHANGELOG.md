@@ -7,11 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## [0.6.1] - 2026-12-26
+
 ### Changed
 - **Dependencies**: `treaty>=1.0.0,<2` instead of `>=1.0.0rc35,<1.1`; treaty 1.2.0, which the lock file moves to, masks credentials, such as cookies and tokens, in library logs, printed text and crash messages
 
 ### Fixed
 - `price fetch` keeps the bean-price cache in `$XDG_CACHE_HOME/bean-price` (default `~/.cache/bean-price`) instead of the temp dir, which macOS clears of files untouched for three days, so remembered no-price dates survive between weekly runs
+
+### Security
+- `pydantic-settings==2.14.2` instead of `==2.14.1`, which has a known vulnerability (GHSA-4xgf-cpjx-pc3j)
+- The lock file moves to patched releases of certifi, urllib3 and idna; the published package does not pin them
 
 ## [0.6.0] - 2026-10-06
 
