@@ -15,7 +15,7 @@ dependencies = [
     "python-dateutil>=2.8.2",
     "beanprice2>=2.1.2",
     "pydantic-settings==2.14.1",
-    "treaty>=1.2.0,<2",
+    "treaty>=1.0.0,<2",
 ]
 keywords = ["beancount", "cli", "accounting", "automation", "agent"]
 classifiers = [

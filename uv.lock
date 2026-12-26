@@ -124,7 +124,7 @@ requires-dist = [
     { name = "pydantic", specifier = "==2.13.4" },
     { name = "pydantic-settings", specifier = "==2.14.1" },
     { name = "python-dateutil", specifier = ">=2.8.2" },
-    { name = "treaty", specifier = ">=1.2.0,<2" },
+    { name = "treaty", specifier = ">=1.0.0,<2" },
 ]
 
 [package.metadata.requires-dev]
